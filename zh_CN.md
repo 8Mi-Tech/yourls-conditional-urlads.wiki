@@ -16,14 +16,16 @@
 
 如果你有其他想要支持的服务，请为其发起issue
 
-插件预览图<br>
+---
+## 截图
+插件设置界面<br>
 ![image](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/10f90da0-357c-4426-a96a-086b1451fa85)
 
 ---
 ## 如何安装
 1. 克隆到 `/user/plugins` 这个插件文件夹下
 2. 在管理员操作中心的插件管理启用该插件
-3. 在管理员页面设置参数
+3. 在`Conditional URLAds`插件设置页面内设置参数
 3. 测试短连接地址转换是否成功( sho.rt/a/test -> adfly -> sho.rt/test)
 4. 有问题记得反馈即可
 
@@ -60,14 +62,14 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 1. 先[登录](https://publisher.linkvertise.com/)
 2. 在网站左侧点击`Full Script API`, 并在右侧选择`Activate Full Script API`
 3. 再点击左侧的按钮`Full Script API`, 你应该会看到如下代码框内文本，并所需的文本是我马赛克的那串文本
-4. 并将ID复制进`插件设置页面`的`OuO.io`选项
+4. 并将ID复制进`插件设置页面`的`Linkvertise`选项
 ```html
 <script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script><script>linkvertise(******, {whitelist: [], blacklist: [""]});</script>
 ```
 
 ---
 ## 目标清单
-状态标志    :x: 未解决    :o: 解决   :question: 未知状态
+状态标志  :x: 未解决  :o: 解决  :question: 未知状态
 | 状态 | 问题 |  解决方案 |
 |-|-|-|
 | :o: | 检测并兼容 [Ban User-Agent](https://github.com/8Mi-Tech/yourls-ban-useragent) 插件 | 不用检测了，他直接抢在我前面执行，草了
@@ -78,4 +80,5 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 ## 致谢
 - 原作者：[@HeroCC](https://github.com/HeroCC)
 - 后续更新 : [@JackBailey](https://github.com/JackBailey)
+- WebUI设置页：[@8Mi_Yile](https://github.com/8MiYile)
 - Linkverse支持: [@8Mi_Yile](https://github.com/8MiYile) (创意来源于[FutureStunt/linkvertise](https://github.com/FutureStunt/linkvertise))
