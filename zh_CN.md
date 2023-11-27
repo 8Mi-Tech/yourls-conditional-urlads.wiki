@@ -19,7 +19,7 @@
 ---
 ## 截图
 插件设置界面<br>
-![image](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/10f90da0-357c-4426-a96a-086b1451fa85)
+![插件设置界面](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/71a42d9a-f45d-435b-9255-6b4ace0aee31)
 
 ---
 ## 如何安装
@@ -73,12 +73,12 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 | 状态 | 问题 |  解决方案 |
 |-|-|-|
 | :o: | 检测并兼容 [Ban User-Agent](https://github.com/8Mi-Tech/yourls-ban-useragent) 插件 | 不用检测了，他直接抢在我前面执行，草了
-| :o: | 配置文件从 `user-config.php` 迁移到 `/admin/plugins.php?page=conditional_urlads_settings` | ![image](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/10f90da0-357c-4426-a96a-086b1451fa85)
-
+| :o: | 配置文件从 `user-config.php` 迁移到 `/admin/plugins.php?page=conditional_urlads_settings` | ![插件设置界面](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/71a42d9a-f45d-435b-9255-6b4ace0aee31)
 
 ---
 ## 致谢
 - 原作者：[@HeroCC](https://github.com/HeroCC)
-- 后续更新 : [@JackBailey](https://github.com/JackBailey)
-- WebUI设置页：[@8Mi_Yile](https://github.com/8MiYile)
+- 后续更新: [@JackBailey](https://github.com/JackBailey)
+- WebUI设置页: [@8Mi_Yile](https://github.com/8MiYile)
+- WebUI多语言支持: [@8Mi_Yile](https://github.com/8MiYile)
 - Linkverse支持: [@8Mi_Yile](https://github.com/8MiYile) (创意来源于[FutureStunt/linkvertise](https://github.com/FutureStunt/linkvertise))
