@@ -16,6 +16,9 @@
 
 如果你有其他想要支持的服务，请为其发起issue
 
+插件预览图<br>
+![image](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/10f90da0-357c-4426-a96a-086b1451fa85)
+
 ---
 ## 如何安装
 1. 克隆到 `/user/plugins` 这个插件文件夹下
