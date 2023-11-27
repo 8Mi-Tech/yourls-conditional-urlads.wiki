@@ -19,19 +19,15 @@
 ---
 ## 如何安装
 1. 克隆到 `/user/plugins` 这个插件文件夹下
-2. 在原地复制 `user-config.php.example` 并更名为 `user-config.php`
-3. 编辑插件配置 (`user-config.php`) 
-4. 在管理员操作中心的插件管理启用该插件
-5. 测试短连接地址转换是否成功( sho.rt/a/test -> adfly -> sho.rt/test)
-6. 有问题记得反馈即可
+2. 在管理员操作中心的插件管理启用该插件
+3. 在管理员页面设置参数
+3. 测试短连接地址转换是否成功( sho.rt/a/test -> adfly -> sho.rt/test)
+4. 有问题记得反馈即可
 
 ### Linux用户可以看看这边 (假设你已经cd到自己的yourls站点文件夹)
 ```bash
 cd user/plugins
-git clone https://github.com/HeroCC/yourls-conditional-urlads
-cd yourls-conditional-urlads
-cp user-config.php.example user-config.php
-vim user-config.php
+git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 ```
 ---
 ## 获取ID
@@ -42,25 +38,25 @@ vim user-config.php
 1. 先[进去](https://login.adf.ly/login)登录，完事后回来继续看教程
 2. [点我访问](https://adf.ly/publisher/tools#tools-api)以获得UserID
 3. 你的ID显示在`Your User ID:`或者是`你的用户ID：` *不是API key阿喂!!!*
-4. 并将ID复制进`user-config.php`的`ADFLY_ID`选项 (替换掉`input_your_id_here`)
+4. 并将ID复制进`插件设置页面`的`Adfly`选项
 
 ### AdFocus
 1. 先[进去](http://adfoc.us/)登录，完事后回来继续看教程
 2. [点我访问](http://adfoc.us/tools/site-links)以获得ID
 3. 你的ID在网页里面显示的模板链接 在`?id=`右边
-4. 并将ID复制进`user-config.php`的`ADFOCUS_ID`选项 (替换掉`input_your_id_here`)
+4. 并将ID复制进`插件设置页面`的`Adfoc.us`选项
 
 ### ouo.io
 1. 先[进去](https://ouo.io/auth/signin)登录，完事后回来继续看教程(提示capecha的 关掉Adblock这类插件)
 2. [点我访问](https://ouo.io/manage/tools/full-page-script)以获得token
 3. 你的ID应该在`ouo_token`这个选项
-4. 并将ID复制进`user-config.php`的`OUO_ID`选项 (替换掉`input_your_id_here`)
+4. 并将ID复制进`插件设置页面`的`OuO.io`选项
 
 ### Linkvertise
 1. 先[登录](https://publisher.linkvertise.com/)
 2. 在网站左侧点击`Full Script API`, 并在右侧选择`Activate Full Script API`
-3. 再点击左侧的按钮`Full Script API`, 你应该会看到如下文本，并所需的文本是我马赛克的那串文本
-4. 并将ID复制进`user-config.php`的`LINKVERTISE_ID`选项 (替换掉`input_your_id_here`)
+3. 再点击左侧的按钮`Full Script API`, 你应该会看到如下代码框内文本，并所需的文本是我马赛克的那串文本
+4. 并将ID复制进`插件设置页面`的`OuO.io`选项
 ```html
 <script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script><script>linkvertise(******, {whitelist: [], blacklist: [""]});</script>
 ```
@@ -71,7 +67,8 @@ vim user-config.php
 | 状态 | 问题 |  解决方案 |
 |-|-|-|
 | :o: | 检测并兼容 [Ban User-Agent](https://github.com/8Mi-Tech/yourls-ban-useragent) 插件 | 不用检测了，他直接抢在我前面执行，草了
-| :x: | 配置文件从 `user-config.php` 迁移到 `/admin/plugins.php?page=conditional-urlads` | 
+| :o: | 配置文件从 `user-config.php` 迁移到 `/admin/plugins.php?page=conditional_urlads_settings` | ![image](https://github.com/8Mi-Tech/yourls-conditional-urlads/assets/25455400/10f90da0-357c-4426-a96a-086b1451fa85)
+
 
 ---
 ## 致谢
