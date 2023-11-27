@@ -24,7 +24,8 @@
 3. 测试短连接地址转换是否成功( sho.rt/a/test -> adfly -> sho.rt/test)
 4. 有问题记得反馈即可
 
-### Linux用户可以看看这边 (假设你已经cd到自己的yourls站点文件夹)
+### Linux用户可以看看这边
+(假设你已经cd到自己的yourls站点文件夹)
 ```bash
 cd user/plugins
 git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
