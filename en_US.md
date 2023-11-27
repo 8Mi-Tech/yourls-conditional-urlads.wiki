@@ -74,4 +74,5 @@ Status Tags:  :x: Not Solve  :o: Solved  :question: Unknown
 - Original : [@HeroCC](https://github.com/HeroCC)
 - Patch Updater : [@JackBailey](https://github.com/JackBailey)
 - WenUI Support : [@8Mi_Yile](https://github.com/8MiYile)
+- WebUI i18n Support: [@8Mi_Yile](https://github.com/8MiYile)
 - Linkverse Support: [@8Mi_Yile](https://github.com/8MiYile) (Powered By [FutureStunt/linkvertise](https://github.com/FutureStunt/linkvertise))
