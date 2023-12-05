@@ -20,7 +20,7 @@ Currently, the following shorteners are supported:
 - [AdFoc.us](https://8mi.ink/f/ref-adfoc), trigger `f/`
 - [ouo.io](https://8mi.ink/o/ref-ouoio), trigger `o/`
 - [Linkvertise](https://8mi.ink/l/ref-linkvertise), trigger `l/`
-- [Shorte.st](https://8mi.ink/s/ref-shortest), trigger `s/`
+- [Shorte.st](https://8mi.ink/s/ref-shorte), trigger `s/`
 
 Going to a shorturl with a trigger before it will automatically forward the url through the selected service (ex *sho.rt/a/test*). If it recognizes a trigger but there is no associated service it will not monetize the link.
 
