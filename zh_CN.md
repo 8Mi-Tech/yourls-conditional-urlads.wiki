@@ -19,7 +19,7 @@
 - [AdFoc.us](https://8mi.ink/f/ref-adfoc), 触发标识 `f/`
 - [ouo.io](https://8mi.ink/o/ref-ouoio), 触发标识 `o/`
 - [Linkvertise](https://8mi.ink/l/ref-linkvertise), 触发标识 `l/`
-- [Shorte.st](https://8mi.ink/s/ref-shortest), 触发标识 `s/`
+- [Shorte.st](https://8mi.ink/s/http://join-shortest.com/ref/3f04dc5613?user-type=new), 触发标识 `s/`
 
 到一个有触发器的短地址服务之前，会自动通过选定的服务转发该url（例如*sho.rt/a/test*）。如果它识别了一个触发器，但没有相关的服务，它将不会使链接广告化。
 
