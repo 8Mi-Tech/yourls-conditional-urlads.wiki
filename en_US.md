@@ -56,7 +56,7 @@ To properly setup this plugin, you need to manually change the IDs from the defa
 3. Your ID is the number after '?id='
 4. copy the `ID` into the `Adfoc.us` option of `Plugin Settings (WebUI)`
 
-### ouo.io
+### OuO.io
 1. Ensure you have a valid account and are logged in
 2. Navigate to [this url](https://ouo.io/manage/tools/full-page-script)
 3. Your ID is the bit inside the quotes for `ouo_token`
