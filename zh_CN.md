@@ -19,6 +19,7 @@
 - [AdFoc.us](https://8mi.ink/f/ref-adfoc), 触发标识 `f/`
 - [ouo.io](https://8mi.ink/o/ref-ouoio), 触发标识 `o/`
 - [Linkvertise](https://8mi.ink/l/ref-linkvertise), 触发标识 `l/`
+- [Shorte.st](https://8mi.ink/s/ref-shortest), 触发标识 `s/`
 
 到一个有触发器的短地址服务之前，会自动通过选定的服务转发该url（例如*sho.rt/a/test*）。如果它识别了一个触发器，但没有相关的服务，它将不会使链接广告化。
 
@@ -60,7 +61,7 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 3. 你的ID在网页里面显示的模板链接 在`?id=`右边
 4. 并将ID复制进`插件设置页面`的`Adfoc.us`选项
 
-### ouo.io
+### OuO.io
 1. 先[进去](https://ouo.io/auth/signin)登录，完事后回来继续看教程(提示capecha的 关掉Adblock这类插件)
 2. [点我访问](https://ouo.io/manage/tools/full-page-script)以获得token
 3. 你的ID应该在`ouo_token`这个选项
@@ -74,6 +75,12 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 ```html
 <script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script><script>linkvertise(******, {whitelist: [], blacklist: [""]});</script>
 ```
+
+### Shorte.st
+1. 先[登录](https://shorte.st/login),登录成功后记得返回到这里
+2. [点我访问](https://shorte.st/tools/quick?user-type=new)以获得`API Token`
+3. 你的`API Token`旁边应该有个`Copy`按钮,请点击
+4. 并将ID复制进`插件设置页面`的`Shorte.st`选项
 
 ---
 ## 目标清单
