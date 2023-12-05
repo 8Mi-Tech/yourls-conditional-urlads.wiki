@@ -20,6 +20,7 @@ Currently, the following shorteners are supported:
 - [AdFoc.us](https://8mi.ink/f/ref-adfoc), trigger `f/`
 - [ouo.io](https://8mi.ink/o/ref-ouoio), trigger `o/`
 - [Linkvertise](https://8mi.ink/l/ref-linkvertise), trigger `l/`
+- [Shorte.st](https://8mi.ink/s/ref-shortest), trigger `s/`
 
 Going to a shorturl with a trigger before it will automatically forward the url through the selected service (ex *sho.rt/a/test*). If it recognizes a trigger but there is no associated service it will not monetize the link.
 
@@ -69,6 +70,12 @@ To properly setup this plugin, you need to manually change the IDs from the defa
 ```html
 <script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script><script>linkvertise(******, {whitelist: [], blacklist: [""]});</script>
 ```
+
+### Shorte.st
+1. First [login](https://shorte.st/login), remember to return here after successful login
+2. [Click me to visit](https://shorte.st/tools/quick?user-type=new) to obtain an `API Token`.
+3. There should be a `Copy` button next to your `API Token`, please click on it.
+4. And paste the copied content into the `Shorte.st` option of the `plugin settings page`
 
 ---
 ## To Do List
