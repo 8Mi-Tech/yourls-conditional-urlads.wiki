@@ -80,7 +80,7 @@ git clone https://github.com/8Mi-Tech/yourls-conditional-urlads
 1. 先[登录](https://shorte.st/login),登录成功后记得返回到这里
 2. [点我访问](https://shorte.st/tools/quick?user-type=new)以获得`API Token`
 3. 你的`API Token`旁边应该有个`Copy`按钮,请点击
-4. 并将ID复制进`插件设置页面`的`Shorte.st`选项
+4. 并将复制的内容粘贴到`插件设置页面`的`Shorte.st`选项
 
 ---
 ## 目标清单
