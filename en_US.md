@@ -9,7 +9,7 @@
 
 - Requires [YOURLS](https://yourls.org) `1.91` and above.
 - Select language: [:cn:](./zh_CN) / [:us:](./en_US)
-- This Page's Language is：:us: [English(US)](./en_US)
+- This Page's Language is：[:us:]([English(US)](./en_US))
 
 ---
 ## Description
