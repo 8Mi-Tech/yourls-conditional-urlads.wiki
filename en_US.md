@@ -7,7 +7,7 @@
 ![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/8Mi-Tech/yourls-conditional-urlads/main)
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/8Mi-Tech/yourls-conditional-urlads/main)
 
-- Requires [YOURLS](https://yourls.org) `>= 1.91`.
+- Requires [YOURLS](https://yourls.org) `>= 1.10`.
 - Select language: [:cn:](./zh_CN) / [:us:](./en_US)
 - This Page's Language is：[:us:]([English(US)](./en_US))
 
