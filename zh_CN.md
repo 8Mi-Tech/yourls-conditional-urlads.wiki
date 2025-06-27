@@ -7,7 +7,7 @@
 ![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/8Mi-Tech/yourls-conditional-urlads/main?label=更新频率)
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/8Mi-Tech/yourls-conditional-urlads/main?label=最后提交)
 
-- 需要安装 [YOURLS](https://yourls.org) 大于或等于`1.91`版本
+- 需要安装 [YOURLS](https://yourls.org) `>= 1.91` 版本
 - 选择语言切换页面: [:cn:](./zh_CN) / [:us:](./en_US)
 - 当前页面语言为： :cn: [中文(简体)](./zh_CN)
 ---
